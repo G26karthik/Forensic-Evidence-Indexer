@@ -1,0 +1,11 @@
+# Local credentials and generated artifacts
+.env
+build/
+build-*/
+reports/
+*.user
+*.suo
+
+# Local planning material
+prd*.txt
+ponytail-enterprise-scale.mdc
